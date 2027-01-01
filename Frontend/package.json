@@ -24,7 +24,7 @@
     "vue-router": "^5.4.0"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.11",
+    "@vitejs/plugin-vue": "^6.1.2",
     "json-server": "^1.0.0-beta.15",
     "vite": "^8.4.0",
     "vite-plugin-vue-devtools": "^8.2.1"
